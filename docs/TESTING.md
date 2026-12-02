@@ -6,10 +6,10 @@ PASSED
 
 ## Coverage Overview
 
-- **Total coverage:** 95%
-- **Statements:** 2055
-- **Covered lines:** 1961
-- **Missing lines:** 94
+- **Total coverage:** 96%
+- **Statements:** 2012
+- **Covered lines:** 1938
+- **Missing lines:** 74
 - **Excluded lines:** 0
 
 ## Coverage by File
@@ -34,22 +34,22 @@ PASSED
 | `src/transit_advisor/domain/exceptions.py` | 21 | 0 | 100% |
 | `src/transit_advisor/domain/journey.py` | 10 | 0 | 100% |
 | `src/transit_advisor/domain/notification.py` | 25 | 1 | 96% |
-| `src/transit_advisor/domain/repositories/agency.py` | 7 | 0 | 100% |
+| `src/transit_advisor/domain/repositories/agency.py` | 6 | 0 | 100% |
 | `src/transit_advisor/domain/repositories/database_transfer.py` | 6 | 0 | 100% |
 | `src/transit_advisor/domain/repositories/notification.py` | 6 | 0 | 100% |
-| `src/transit_advisor/domain/repositories/route.py` | 9 | 0 | 100% |
+| `src/transit_advisor/domain/repositories/route.py` | 8 | 0 | 100% |
 | `src/transit_advisor/domain/repositories/scheduleversion.py` | 6 | 0 | 100% |
-| `src/transit_advisor/domain/repositories/stop.py` | 7 | 0 | 100% |
-| `src/transit_advisor/domain/repositories/stoptime.py` | 12 | 0 | 100% |
-| `src/transit_advisor/domain/repositories/subscription.py` | 10 | 0 | 100% |
+| `src/transit_advisor/domain/repositories/stop.py` | 6 | 0 | 100% |
+| `src/transit_advisor/domain/repositories/stoptime.py` | 11 | 0 | 100% |
+| `src/transit_advisor/domain/repositories/subscription.py` | 9 | 0 | 100% |
 | `src/transit_advisor/domain/repositories/trip.py` | 9 | 0 | 100% |
 | `src/transit_advisor/domain/route.py` | 39 | 3 | 92% |
 | `src/transit_advisor/domain/schedulediff.py` | 13 | 0 | 100% |
-| `src/transit_advisor/domain/scheduleversion.py` | 15 | 1 | 93% |
-| `src/transit_advisor/domain/stop.py` | 26 | 3 | 88% |
-| `src/transit_advisor/domain/stoptime.py` | 23 | 1 | 96% |
-| `src/transit_advisor/domain/subscription.py` | 15 | 1 | 93% |
-| `src/transit_advisor/domain/trip.py` | 21 | 3 | 86% |
+| `src/transit_advisor/domain/scheduleversion.py` | 12 | 0 | 100% |
+| `src/transit_advisor/domain/stop.py` | 23 | 2 | 91% |
+| `src/transit_advisor/domain/stoptime.py` | 20 | 0 | 100% |
+| `src/transit_advisor/domain/subscription.py` | 12 | 0 | 100% |
+| `src/transit_advisor/domain/trip.py` | 18 | 2 | 89% |
 | `src/transit_advisor/domain/upload_result.py` | 11 | 0 | 100% |
 | `src/transit_advisor/infrastructure/__init__.py` | 0 | 0 | 100% |
 | `src/transit_advisor/infrastructure/archive/gtfs_archive_reader.py` | 17 | 0 | 100% |
@@ -69,15 +69,15 @@ PASSED
 | `src/transit_advisor/infrastructure/gtfs/mappers/stoptime.py` | 13 | 2 | 85% |
 | `src/transit_advisor/infrastructure/gtfs/mappers/trip.py` | 8 | 0 | 100% |
 | `src/transit_advisor/infrastructure/gtfs/parsing.py` | 12 | 0 | 100% |
-| `src/transit_advisor/infrastructure/repositories/agency.py` | 34 | 5 | 85% |
+| `src/transit_advisor/infrastructure/repositories/agency.py` | 29 | 1 | 97% |
 | `src/transit_advisor/infrastructure/repositories/analytics.py` | 41 | 0 | 100% |
 | `src/transit_advisor/infrastructure/repositories/database_transfer.py` | 72 | 0 | 100% |
 | `src/transit_advisor/infrastructure/repositories/notification.py` | 43 | 0 | 100% |
-| `src/transit_advisor/infrastructure/repositories/route.py` | 51 | 5 | 90% |
+| `src/transit_advisor/infrastructure/repositories/route.py` | 46 | 1 | 98% |
 | `src/transit_advisor/infrastructure/repositories/scheduleversion.py` | 32 | 0 | 100% |
-| `src/transit_advisor/infrastructure/repositories/stop.py` | 34 | 5 | 85% |
-| `src/transit_advisor/infrastructure/repositories/stoptime.py` | 57 | 5 | 91% |
-| `src/transit_advisor/infrastructure/repositories/subscription.py` | 44 | 3 | 93% |
+| `src/transit_advisor/infrastructure/repositories/stop.py` | 29 | 1 | 97% |
+| `src/transit_advisor/infrastructure/repositories/stoptime.py` | 54 | 3 | 94% |
+| `src/transit_advisor/infrastructure/repositories/subscription.py` | 39 | 2 | 95% |
 | `src/transit_advisor/infrastructure/repositories/trip.py` | 43 | 5 | 88% |
 | `src/transit_advisor/logging_config.py` | 10 | 3 | 70% |
 | `src/transit_advisor/main.py` | 48 | 0 | 100% |
@@ -106,19 +106,16 @@ PASSED
 - `src/transit_advisor/domain/agency.py`: 28, 31
 - `src/transit_advisor/domain/notification.py`: 30
 - `src/transit_advisor/domain/route.py`: 33, 36, 39
-- `src/transit_advisor/domain/scheduleversion.py`: 22
-- `src/transit_advisor/domain/stop.py`: 25, 28, 38
-- `src/transit_advisor/domain/stoptime.py`: 34
-- `src/transit_advisor/domain/subscription.py`: 22
-- `src/transit_advisor/domain/trip.py`: 23, 26, 30
+- `src/transit_advisor/domain/stop.py`: 25, 28
+- `src/transit_advisor/domain/trip.py`: 23, 26
 - `src/transit_advisor/infrastructure/gtfs/mappers/route.py`: 11, 12
 - `src/transit_advisor/infrastructure/gtfs/mappers/stop.py`: 14, 15
 - `src/transit_advisor/infrastructure/gtfs/mappers/stoptime.py`: 14, 15
-- `src/transit_advisor/infrastructure/repositories/agency.py`: 24, 41, 42, 43, 46
-- `src/transit_advisor/infrastructure/repositories/route.py`: 23, 40, 41, 42, 45
-- `src/transit_advisor/infrastructure/repositories/stop.py`: 24, 41, 42, 43, 46
-- `src/transit_advisor/infrastructure/repositories/stoptime.py`: 24, 61, 70, 112, 117
-- `src/transit_advisor/infrastructure/repositories/subscription.py`: 35, 80, 81
+- `src/transit_advisor/infrastructure/repositories/agency.py`: 24
+- `src/transit_advisor/infrastructure/repositories/route.py`: 23
+- `src/transit_advisor/infrastructure/repositories/stop.py`: 24
+- `src/transit_advisor/infrastructure/repositories/stoptime.py`: 24, 96, 101
+- `src/transit_advisor/infrastructure/repositories/subscription.py`: 74, 75
 - `src/transit_advisor/infrastructure/repositories/trip.py`: 26, 64, 65, 67, 70
 - `src/transit_advisor/logging_config.py`: 12, 13, 19
 - `src/transit_advisor/rate_limit.py`: 27, 28, 29, 33, 49, 54, 55
